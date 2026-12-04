@@ -11,42 +11,45 @@
 ![alt text](image-1.png)
 
 ## 2. Rancangan Struck
-#define MAX_DATA 31       // Kapasitas maksimal 31 hari (syarat min. 20 data)
-#define TARGET_TIDUR 8.0f // Standar kebutuhan tidur ideal 8 jam/hari
+```c
+#define MAX_DATA 31         // Kapasitas maksimal 31 hari (syarat min. 20 data)
+#define TARGET_TIDUR 8.0f   // Standar kebutuhan tidur ideal 8 jam/hari
 
 typedef struct {
-    char tanggal[15];    // Tanggal pencatatan (format: DD-MM-YYYY)
-    float durasiJam;     // Total durasi tidur dalam satuan jam (0.1 - 24.0)
-    int skalaSegar;      // Skala kesegaran saat bangun (1 - 5)
-    float utangTidur;    // Hasil hitung selisih dari target 8.0 jam
-    float skorKualitas;  // Hasil hitung indeks kualitas tidur (0 - 100)
-    char status[20];     // Kategori ("Optimal", "Kurang Tidur", "Kelelahan Kritis")
+    char tanggal[15];       // Tanggal pencatatan (format: DD-MM-YYYY)
+    float durasiJam;        // Total durasi tidur dalam satuan jam (0.1 - 24.0)
+    int skalaSegar;         // Skala kesegaran saat bangun (1 - 5)
+    float utangTidur;       // Hasil hitung selisih dari target 8.0 jam
+    float skorKualitas;     // Hasil hitung indeks kualitas tidur (0 - 100)
+    char status[20];        // Kategori ("Optimal", "Kurang Tidur", "Kelelahan Kritis")
 } CatatanTidur;
+```
 
 ## 3. Daftar Fungsi
 
 **Kelompok pengolahan Data**
-    .void hitungEvaluasi(CatatanTidur *c)
-     Menghitung utang tidur harian (utangTidur), indeks kualitas tidur (skorKualitas skala 0–100), serta menetapkan label status secara otomatis.
+    .```void hitungEvaluasi(CatatanTidur *c)```
+     Menghitung utang tidur harian (```utangTidur```), indeks kualitas tidur (```skorKualitas skala 0–100```), serta menetapkan label status secara otomatis.
 
-    .void tambahData(CatatanTidur data[], int *jumlah)
+   . ```void tambahData(CatatanTidur data[], int *jumlah)```
      Menerima input data tidur baru dari pengguna lengkap dengan validasi kapasitas penuh dan validasi rentang angka (durasiJam 0.1–24 dan skalaSegar 1–5).
     
-    . void muatContoh(CatatanTidur data[], int *jumlah)
+   . ``` void muatContoh(CatatanTidur data[], int *jumlah)```
      Memuat 5 data simulasi awal ke dalam array untuk mempermudah demonstrasi program.
 
 **Kelompok Tampilan, Sorting, & Searching**
-   . void tampilkanRekap(CatatanTidur data[], int jumlah)
+   . ```void tampilkanRekap(CatatanTidur data[], int jumlah)```
      Menampilkan seluruh catatan tidur dalam format tabel rapi beserta ringkasan statistik (rata-rata durasi tidur dan total akumulasi utang tidur).
 
-   . void urutkanData(CatatanTidur data[], int jumlah, int ascending)
-     Mengimplementasikan algoritma Selection Sort secara manual untuk mengurutkan data berdasarkan skorKualitas dari terburuk ke terbaik (ascending = 1) maupun dari terbaik ke terburuk (ascending = 0).
+   . ```void urutkanData(CatatanTidur data[], int jumlah, int ascending)```
+     Mengimplementasikan algoritma Selection Sort secara manual untuk mengurutkan data berdasarkan skorKualitas dari terburuk ke terbaik (```ascending = 1```) maupun dari terbaik ke terburuk (```ascending = 0```).
 
-   . void cariData(CatatanTidur data[], int jumlah)
+   . ```void cariData(CatatanTidur data[], int jumlah)```
      Mengimplementasikan algoritma Linear Search untuk mencari dan menampilkan detail catatan tidur berdasarkan tanggal (DD-MM-YYYY).
 
 ## 4. Kode Non Final
 
+```c
 #include <stdio.h>
 #include <string.h>
 
@@ -137,8 +140,9 @@ int main() {
 
     return 0;
 }
+```
 
-## Kendala Dan Upaya Perbaikan
+## 5. Kendala Dan Upaya Perbaikan
 
 **Kendala:** pada Percobaan awal, pengurutan mode "Terburuk ke Terbaik" membandingkan durasiJam sehingga urutan kolom Status tidak sejajar dan berantakan apabila ada dua hari dengan durasi sama namun skala kesegaran berbeda.
 **Upaya Perbaikan:** Menyamakan kriteria perbandingan pada fungsi sorting agar sepenuh nya mengurutkan berdasarkan skorKualitas baik untuk urutan menaik maupun  menurun.
