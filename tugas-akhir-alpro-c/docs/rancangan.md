@@ -28,23 +28,23 @@ typedef struct {
 ## 3. Daftar Fungsi
 
 **Kelompok pengolahan Data**
-    .```void hitungEvaluasi(CatatanTidur *c)```
+   - ```void hitungEvaluasi(CatatanTidur *c)```
      Menghitung utang tidur harian (```utangTidur```), indeks kualitas tidur (```skorKualitas skala 0–100```), serta menetapkan label status secara otomatis.
 
-   . ```void tambahData(CatatanTidur data[], int *jumlah)```
+   - ```void tambahData(CatatanTidur data[], int *jumlah)```
      Menerima input data tidur baru dari pengguna lengkap dengan validasi kapasitas penuh dan validasi rentang angka (durasiJam 0.1–24 dan skalaSegar 1–5).
     
-   . ``` void muatContoh(CatatanTidur data[], int *jumlah)```
+   - ``` void muatContoh(CatatanTidur data[], int *jumlah)```
      Memuat 5 data simulasi awal ke dalam array untuk mempermudah demonstrasi program.
 
 **Kelompok Tampilan, Sorting, & Searching**
-   . ```void tampilkanRekap(CatatanTidur data[], int jumlah)```
+   - ```void tampilkanRekap(CatatanTidur data[], int jumlah)```
      Menampilkan seluruh catatan tidur dalam format tabel rapi beserta ringkasan statistik (rata-rata durasi tidur dan total akumulasi utang tidur).
 
-   . ```void urutkanData(CatatanTidur data[], int jumlah, int ascending)```
+   - ```void urutkanData(CatatanTidur data[], int jumlah, int ascending)```
      Mengimplementasikan algoritma Selection Sort secara manual untuk mengurutkan data berdasarkan skorKualitas dari terburuk ke terbaik (```ascending = 1```) maupun dari terbaik ke terburuk (```ascending = 0```).
 
-   . ```void cariData(CatatanTidur data[], int jumlah)```
+   - ```void cariData(CatatanTidur data[], int jumlah)```
      Mengimplementasikan algoritma Linear Search untuk mencari dan menampilkan detail catatan tidur berdasarkan tanggal (DD-MM-YYYY).
 
 ## 4. Kode Non Final
