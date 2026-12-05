@@ -7,10 +7,10 @@
 typedef struct {
     char tanggal[15];
     float durasiJam;
-    int skalaSegar;      // Skala 1 - 5
-    float utangTidur;    // Hasil pengolahan
-    float skorKualitas;  // Hasil pengolahan (0 - 100)
-    char status[20];     // "Optimal", "Kurang Tidur", "Kritis"
+    int skalaSegar;      
+    float utangTidur;    
+    float skorKualitas;  
+    char status[20];     
 } CatatanTidur;
 
 // 1. FUNGSI PENGOLAHAN DATA (Hitung Utang, Skor, & Status)
