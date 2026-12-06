@@ -4,11 +4,11 @@
 
 ### A. Flowchart Alur Utama
 
-![Flowchart Alur Utama](./flowchart-main.png)
+![Flowchart Alur Utama](./image.png)
 
 ### B. Flowchart Evaluasi Tidur
 
-![Flowchart Evaluasi Tidur](./flowchart-evaluasi.png)
+![Flowchart Evaluasi Tidur](./image-1.png)
 
 ## 2. Rancangan Struct
 ```c
