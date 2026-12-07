@@ -147,4 +147,3 @@ int main() {
 - **Kendala:** pada Percobaan awal, pengurutan mode "Terburuk ke Terbaik" membandingkan ```durasiJam``` sehingga urutan kolom Status tidak sejajar dan berantakan apabila ada dua hari dengan durasi sama namun skala kesegaran berbeda.
 
 - **Upaya Perbaikan:** Menyamakan kriteria perbandingan pada fungsi sorting agar sepenuh nya mengurutkan berdasarkan ```skorKualitas``` baik untuk urutan menaik maupun  menurun.
-
