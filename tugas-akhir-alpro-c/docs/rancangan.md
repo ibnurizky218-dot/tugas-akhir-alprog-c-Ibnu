@@ -4,11 +4,19 @@
 
 ### A. Flowchart Alur Utama
 
+<<<<<<< HEAD
 ![Flowchart Alur Utama](./flowchart-main.png)
 
 ### B. Flowchart Evaluasi Tidur
 
 ![Flowchart Evaluasi Tidur](./flowchart-evaluasi.png)
+=======
+![Flowchart Alur Utama](./image.png)
+
+### B. Flowchart Evaluasi Tidur
+
+![Flowchart Evaluasi Tidur](./image-1.png)
+>>>>>>> 9443b713931feafe2720af98c76a3c99489c8b3c
 
 ## 2. Rancangan Struct
 ```c
@@ -146,4 +154,8 @@ int main() {
 
 - **Kendala:** pada Percobaan awal, pengurutan mode "Terburuk ke Terbaik" membandingkan ```durasiJam``` sehingga urutan kolom Status tidak sejajar dan berantakan apabila ada dua hari dengan durasi sama namun skala kesegaran berbeda.
 
+<<<<<<< HEAD
 - **Upaya Perbaikan:** Menyamakan kriteria perbandingan pada fungsi sorting agar sepenuh nya mengurutkan berdasarkan ```skorKualitas``` baik untuk urutan menaik maupun  menurun.
+=======
+- **Upaya Perbaikan:** Menyamakan kriteria perbandingan pada fungsi sorting agar sepenuh nya mengurutkan berdasarkan ```skorKualitas``` baik untuk urutan menaik maupun  menurun.
+>>>>>>> 9443b713931feafe2720af98c76a3c99489c8b3c
