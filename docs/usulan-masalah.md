@@ -7,21 +7,21 @@
 
 ## 2. Rumusan Masalah
 
-Mahasiswa sering begadang untuk menyelesaikan tugas kuliah sehingga durasi tidur menjadi tidak menentu. Selama ini, mahasiswa hanya mengandalkan perasaan subjektif ("merasa lelah") tanpa mencatat dan menghitung berapa jam akumulasi utang tidur (*sleep debt*) yang menumpuk, sehingga kesulitan mengidentifikasi hari mana yang kualitas tidurnya paling buruk[cite: 1].
+Mahasiswa sering begadang untuk menyelesaikan tugas kuliah sehingga durasi tidur menjadi tidak menentu. Selama ini, mahasiswa hanya mengandalkan perasaan subjektif ("merasa lelah") tanpa mencatat dan menghitung berapa jam akumulasi utang tidur (*sleep debt*) yang menumpuk, sehingga kesulitan mengidentifikasi hari mana yang kualitas tidurnya paling buruk.
 
 ## 3. Bukti Tahap *Empathize*
 
-Berdasarkan hasil obrolan singkat dengan [Inisial Teman, misal: R.A.], mahasiswa yang tinggal di kos, ia sering mengalami kelelahan dan sulit fokus di kelas pagi karena tidur larut malam selama beberapa hari berturut-turut, namun tidak pernah merekap total jam tidur yang hilang maupun mengevaluasi tingkat kelelahannya secara terukur[cite: 1].
+Berdasarkan hasil obrolan singkat dengan teman mahasiswa, Karena sering begadang mengerjakan tugas kuliah hingga larut malam, jam tidur jadi berantakan dan sering merasa lelah atau sulit berkonsentrasi saat kelas pagi. Selama ini tidak pernah ada catatan berapa jam kekurangan tidur yang menumpuk dari hari ke hari, sehingga sulit mengetahui seberapa parah pola tidur dalam seminggu terakhir.
 
 ## 4. Solusi yang Diusulkan
 
-Membangun **aplikasi berbasis terminal (CLI)** menggunakan bahasa pemrograman **C** yang ringan, cepat, dan mudah dioperasikan melalui keyboard. Aplikasi ini berfungsi untuk mencatat durasi dan tingkat kesegaran tidur harian, menghitung **utang tidur** (selisih dari target ideal 8 jam), menghitung **skor kualitas tidur (0–100)**, mengklasifikasikan status kelelahan (`Optimal`, `Kurang Tidur`, `Kelelahan Kritis`), mengurutkan catatan berdasarkan skor kualitas, serta mencari riwayat tidur berdasarkan tanggal secara instan[cite: 1, 2].
+Membangun **aplikasi berbasis terminal (CLI)** menggunakan bahasa pemrograman **C** yang ringan, cepat, dan mudah dioperasikan melalui keyboard. Aplikasi ini berfungsi untuk mencatat durasi dan tingkat kesegaran tidur harian, menghitung **utang tidur** (selisih dari target ideal 8 jam), menghitung **skor kualitas tidur (0–100)**, mengklasifikasikan status kelelahan (`Optimal`, `Kurang Tidur`, `Kelelahan Kritis`), mengurutkan catatan berdasarkan skor kualitas, serta mencari riwayat tidur berdasarkan tanggal secara instan.
 
 ## 5. Batasan Sistem
 
 - Sistem **hanya** melakukan operasi pencatatan dan perhitungan evaluasi mandiri berdasarkan input pengguna (bukan alat diagnosis medis dan tidak terhubung dengan sensor/smartwatch).
 - Standar kebutuhan tidur ideal ditetapkan secara tetap sebesar **8,0 jam per hari**.
-- Penyimpanan data bersifat sementara di memori utama (*in-memory* menggunakan *Array of Struct* dengan kapasitas maksimal 31 hari) selama program berjalan, **tanpa menggunakan database** eksternal maupun koneksi jaringan[cite: 2].
+- Penyimpanan data bersifat sementara di memori utama (*in-memory* menggunakan *Array of Struct* dengan kapasitas maksimal 31 hari) selama program berjalan, **tanpa menggunakan database** eksternal maupun koneksi jaringan.
 
 ## 6. Rencana Struktur Data & Algoritma
 
@@ -39,8 +39,8 @@ Membangun **aplikasi berbasis terminal (CLI)** menggunakan bahasa pemrograman **
 ### B. Rencana `Sorting` (Selection Sort)
 
 1. **Berdasarkan `skorKualitas` (Ascending / Terburuk ke Terbaik):** Membantu pengguna mengetahui hari-hari mana saja yang memiliki kualitas tidur paling buruk agar segera dievaluasi.
-2. **Berdasarkan `skorKualitas` (Descending / Terbaik ke Terburuk):** Menampilkan pencapaian hari dengan kualitas tidur paling optimal sebagai acuan pola istirahat yang baik[cite: 2].
+2. **Berdasarkan `skorKualitas` (Descending / Terbaik ke Terburuk):** Menampilkan pencapaian hari dengan kualitas tidur paling optimal sebagai acuan pola istirahat yang baik.
 
 ### C. Rencana `Searching` (Linear Search)
 
-1. **Pencarian Berdasarkan `tanggal`:** Memungkinkan pengguna mengecek detail durasi, utang tidur, skor kualitas, dan status pada tanggal tertentu secara cepat[cite: 2].
+1. **Pencarian Berdasarkan `tanggal`:** Memungkinkan pengguna mengecek detail durasi, utang tidur, skor kualitas, dan status pada tanggal tertentu secara cepat.
