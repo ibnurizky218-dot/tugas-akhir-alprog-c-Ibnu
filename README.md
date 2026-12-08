@@ -48,6 +48,7 @@ Buka terminal pada direktori utama repositori, lalu jalankan perintah berikut:
 
 ## Contoh Penggunaan Program 
 
+```
 === SLEEP DEBT TRACKER (0/31) ===
 1. Tambah Catatan Tidur
 2. Tampilkan Rekap & Analisis
@@ -82,15 +83,15 @@ No   | Tanggal     | Durasi  | Utang   | Skor   | Status
 5    | 03-12-2026  |  8.0 j  |  0.0 j  | 100.0  | Optimal
 ====================================================================
 Rata-rata Tidur: 5.90 jam | Total Utang Tidur: 10.50 jam
-
+```
 ## Tautan Berkas Repositori
 
-- [Usulan Masalah](usulan-masalah.md)
-- [Rancangan program](rancangan.md)
-- [Laporan AKhir](laporan.md)
-- [Laporan Pengujian](pengujian.md)
-- [Catatan Proses (3 Entri)](catatan-proses.md)
-- [pernyataan penggunaan AI dan sumber lain](penggunaan-ai.md)
+- [Usulan Masalah](docs/usulan-masalah.md)
+- [Rancangan program](docs/rancangan.md)
+- [Laporan AKhir](docs/laporan.md)
+- [Laporan Pengujian](docs/pengujian.md)
+- [Catatan Proses (3 Entri)](docs/catatan-proses.md)
+- [pernyataan penggunaan AI dan sumber lain](docs/penggunaan-ai.md)
 
 ## Link Vidio Presentasi
 
@@ -104,4 +105,4 @@ Rata-rata Tidur: 5.90 jam | Total Utang Tidur: 10.50 jam
     - **Materi Kuliah Algoritma dan Pemrograman & Dokumentasi Referensi C** 
     - **W3Schools:** Digunakan sebagai acuan sintaks `typedef struct`, array of struct, pointer parameter fungsi, algoritma Selection Sort, serta Linear Search.
 3. Asisten Diskusi & Code Review:
-    - Google Gemini: Digunakan untuk diskusi penyederhanaan struktur `struct`, pengecekan input buffer pada `scanf`, serta peninjauan tata letak dokumentasi (rincian lengkap tercatat pada (docs/penggunaan-ai.md)).
+    - Google Gemini: Digunakan untuk diskusi penyederhanaan struktur `struct`, pengecekan input buffer pada `scanf`, serta peninjauan tata letak dokumentasi (rincian lengkap tercatat pada [penggunaan AI](docs/penggunaan-ai.md)).
