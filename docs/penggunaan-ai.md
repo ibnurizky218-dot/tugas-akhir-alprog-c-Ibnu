@@ -2,9 +2,9 @@
 Dokumen ini mencatat secara transparan mengenai pemanfaatan alat bantu Kecerdasan Buatan (*Generative AI*, yaitu **Google Gemini**) selama proses perancangan, implementasi kode, dan penyusunan dokumentasi tugas akhir.
 
 ## Interaksi 1 — Penyederhanaan Struktur Data `CatatanTidur` & Alur Program (`docs/rancangan.md` & `src/main.c`)
- **Pertanyaan / Perintah (*Prompt*):**  
+- **Pertanyaan / Perintah (*Prompt*):**  
   "Bagaimana cara membuat struktur data C untuk aplikasi pencatat utang tidur (Sleep Debt Tracker) berbasis terminal agar atributnya simpel tetapi tetap bisa menghitung utang tidur otomatis, mengurutkan skor kualitas, dan mencari tanggal?"
- **Ringkasan Keluaran AI:**  
+- **Ringkasan Keluaran AI:**  
   AI menyarankan penggunaan `typedef struct` bernama `CatatanTidur` yang dipadatkan menjadi 6 atribut inti (`tanggal`, `durasiJam`, `skalaSegar`, `utangTidur`, `skorKualitas`, dan `status`) dengan kapasitas array `MAX_DATA = 31`, serta memisahkan fungsi pengolahan matematis ke dalam `hitungEvaluasi()` dan menempatkan pemuatan 5 data contoh pada menu tersendiri agar kondisi array kosong tetap dapat diuji sejak awal program dijalankan.
  **Bagian yang Diterima, Diubah, atau Ditolak:**  
   - **Diterima:** Penggunaan 6 atribut inti pada `CatatanTidur`, pemisahan fungsi `hitungEvaluasi()` untuk perhitungan otomatis utang tidur (dari target 8,0 jam) dan indeks kualitas tidur (0–100), serta penempatan fungsi `main()` di bagian paling bawah.
@@ -14,9 +14,9 @@ Dokumen ini mencatat secara transparan mengenai pemanfaatan alat bantu Kecerdasa
   Menyusun diagram alir (*flowchart*) untuk alur utama (`main`) dan fungsi evaluasi (`hitungEvaluasi`), lalu memeriksa kesesuaian tipe data dan alur pemanggilan fungsi pada kode sumber `src/main.c`.
 
 ## Interaksi 2 — *Debugging* Input Buffer, Validasi Rentang, & Kriteria Pengurutan (`src/main.c`)
- **Pertanyaan / Perintah (*Prompt*):**  
+ - **Pertanyaan / Perintah (*Prompt*):**  
   "Mengapa saat memasukkan huruf pada menu angka program mengalami infinite loop, input teks tanggal kadang terlewati setelah scanf angka, dan urutan skor kualitas pada Selection Sort sempat tidak sejajar?"
- **Ringkasan Keluaran AI:**  
+ - **Ringkasan Keluaran AI:**  
   AI mengidentifikasi 3 penyebab masalah: (1) `scanf("%d", &menu)` yang gagal membaca huruf menyisakan karakter tersebut di *stdin* sehingga perulangan `do-while` terus berulang tanpa jeda, (2) sisa karakter *newline* (`\n`) di *input buffer* langsung terbaca oleh input string berikutnya, dan (3) kriteria pembandingan *Selection Sort* sebelumnya membandingkan `durasiJam` alih-alih `skorKualitas`.
  **Bagian yang Diterima, Diubah, atau Ditolak:**  
   - **Diterima:** Pengecekan nilai kembalian `if (scanf("%d", &menu) != 1)` disertai pembersih *buffer* `while (getchar() != '\n');`, penggunaan format pembacaan string `scanf(" %14[^\n]", ...)` yang aman dari sisa spasi/*newline*, serta penyeragaman kriteria *Selection Sort* agar sepenuhnya membandingkan `skorKualitas`.
