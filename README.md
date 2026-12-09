@@ -95,7 +95,7 @@ Rata-rata Tidur: 5.90 jam | Total Utang Tidur: 10.50 jam
 
 ## Link Vidio Presentasi
 
-- Link Video (Maks. 3 Menit):https://youtu.be/zBjLFBjepfg?si=hW06ySNVEILGveSP
+- Link Video (Maks. 3 Menit):https://youtu.be/EQSabmQmsnc
 
 ## Sumber Pustaka dan Referensi Kode yang Digunakan
 1. Pustaka Standar Bahasa C:
