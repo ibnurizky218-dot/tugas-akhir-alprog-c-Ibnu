@@ -11,7 +11,7 @@ Mahasiswa sering begadang untuk menyelesaikan tugas kuliah sehingga durasi tidur
 
 ## 3. Bukti Tahap *Empathize*
 
-Berdasarkan hasil obrolan singkat dengan teman mahasiswa, Karena sering begadang mengerjakan tugas kuliah hingga larut malam, jam tidur jadi berantakan dan sering merasa lelah atau sulit berkonsentrasi saat kelas pagi. Selama ini tidak pernah ada catatan berapa jam kekurangan tidur yang menumpuk dari hari ke hari, sehingga sulit mengetahui seberapa parah pola tidur dalam seminggu terakhir.
+Berdasarkan hasil obrolan singkat dengan salah satu mahasiswa, Karena sering begadang mengerjakan tugas kuliah hingga larut malam, jam tidur jadi berantakan dan sering merasa lelah atau sulit berkonsentrasi saat kelas pagi. Selama ini tidak pernah ada catatan berapa jam kekurangan tidur yang menumpuk dari hari ke hari, sehingga sulit mengetahui seberapa parah pola tidur dalam seminggu terakhir.
 
 ## 4. Solusi yang Diusulkan
 
